@@ -1,22 +1,24 @@
-MVPs:
-This app is a clone of AirBnb, allowing homeowners to rent out their homes and allowing travelers to stay in someone's home rather than a hotel.
+Wiki MVPs: Airbnb Clone
+This application is designed to replicate the core functionality of Airbnb, a popular online marketplace that connects people who want to rent out their homes with people who are looking for accommodations. The goal of this project is to allow homeowners to list their homes for rent and enable travelers to find and reserve a home stay for their travel needs.
 
 1. Hosting on Render
-2. Account creation & login, demo user login -- 2 days
-Users can sign up and login
-Usernames and passwords are validated
-People can login as demo users to see how it works without creating an account
-CUD functions require login
-3. Listings -- 3 days
-Users can offer accommodations to other users
-Listings have pictures and lots of details
-4. Reservations (CRUD feature, with checkout) -- 3 days
-Users can reserve places to stay
-Reservations include a checkout, with calendars and dynamic pricing
-5. Locations (Google Maps API) -- 2 days
-Approximate areas of lodgings are shown on Google maps
-This uses the Google Maps API, allowing users to see nearby places
-6. Reviews (CR feature) -- 2 days
-Users can write reviews of places they've stayed
-Users can rate the places in multiple categories
-7. Production README -- 0.5 days
+The application will be hosted on Render, a cloud service that allows developers to build and run applications and websites.
+2. User Authentication - 2 days
+Users will have the ability to sign up and log in.
+Usernames and passwords will be validated to ensure security.
+A demo login feature will be provided for users who want to explore the app without creating an account.
+The application will enforce access controls where Create, Update, and Delete (CUD) operations will require user login.
+3. Property Listings - 3 days
+Users can offer their accommodations for rent to other users.
+Property listings will include multiple images and comprehensive details about the property.
+4. Reservations (CRUD feature, with checkout) - 3 days
+Users can reserve places to stay within the app.
+The reservation system will include a checkout feature with a calendar for selecting dates and dynamic pricing that updates based on the chosen dates.
+5. Location Mapping (Google Maps API) - 2 days
+The application will display the approximate locations of listed accommodations on a map.
+The Google Maps API will be utilized for this feature, providing users with visual context for the location of the accommodation, as well as nearby points of interest.
+6. Reviews (Create & Read feature) - 2 days
+Users will have the ability to write reviews and rate the accommodations where they have stayed.
+Users can rate accommodations in multiple categories, providing nuanced feedback to property owners and future guests.
+7. Production README - 0.5 days
+A comprehensive README will be created detailing the project setup, architecture, technologies used, and features with accompanying screenshots.
