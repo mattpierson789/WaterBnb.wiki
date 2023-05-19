@@ -1,3 +1,4 @@
+MVPs:
 This app is a clone of AirBnb, allowing homeowners to rent out their homes and allowing travelers to stay in someone's home rather than a hotel.
 
 1. Hosting on Render
