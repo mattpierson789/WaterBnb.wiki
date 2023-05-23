@@ -1,26 +1,34 @@
-- ListingsIndex
-- Listing Searchbar
-- `/login`
 
-- LoginForm
-- `/signup`
+`/`
+- `ListingsIndex` 
+     - `Listing`
+- `Search Bar`
 
-- SignupForm
-- `/users/:userId`
+`/login`
+- `LoginForm`
 
-- Profile
-- ReservationsIndex
-- Reservation
-- `/listings/new`
+`/signup`
+- `SignupForm`
 
-- ListingCreateForm
-- `/listings/:listingId`
+`/users/:userId`
 
-- Map
-- Calendar
-- Description
-- Reviews
-- Cart
-- `/listings/:listingId/edit`
+- `Profile`
+- `ReservationsIndex`
+    - `Reservation`
 
-- UpdateListingForm
+`/listings/new`
+
+- `ListingCreateForm`
+
+
+`/listings/:listingId`
+
+- `Map`
+- `Calendar`
+- `Description`
+- `Reviews`
+- `Cart`
+
+
+`/listings/:listingId/edit`
+- `UpdateListingForm`
