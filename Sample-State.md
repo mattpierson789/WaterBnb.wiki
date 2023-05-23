@@ -51,8 +51,16 @@
         id: 1,
         reviewerId: 1,
         listingId: 2,
-        reviewText: 'The apartment was amazing! Highly recommended!',
-        rating: 5,
+        body: 'The apartment was amazing! Highly recommended!',
+        rating: 4.76
+        communication: 5,
+        check-in: 4.5,
+        accuracy: 5,
+        location: 4.3,
+        value: 5
+
+
+
       },
     },
   },
