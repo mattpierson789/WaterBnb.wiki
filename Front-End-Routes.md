@@ -1,8 +1,15 @@
 
 `/`
-- `ListingsIndex` 
-     - `Listing`
+
+- `Splash`
 - `Search Bar`
+     - CalendarComponent
+     - NumberGuests
+
+`/listings/
+    - 'MapComponent'
+    - 'ListingIndex'
+         - Listing
 
 `/login`
 - `LoginForm`
@@ -11,7 +18,6 @@
 - `SignupForm`
 
 `/users/:userId`
-
 - `Profile`
 - `ReservationsIndex`
     - `Reservation`
@@ -23,11 +29,11 @@
 
 `/listings/:listingId`
 
-- `Map`
-- `Calendar`
+- `MapComponent`
+- `CalendarComponent`
 - `Description`
 - `Reviews`
-- `Cart`
+- `CartComponent`
 
 
 `/listings/:listingId/edit`
