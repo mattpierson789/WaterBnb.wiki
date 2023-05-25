@@ -16,8 +16,8 @@
 <h2>Reservations</h2>
 
 - `POST /api/reservations` - make a reservation from the listings page
-- `GET /api/reservations/new` - make an individual reservation
-- `DELETE /api/reservations/new` - cancel a reservation
+- `GET /api/reservations/:id` - make an individual reservation
+- `DELETE /api/reservations/:id` - cancel a reservation
 
 <h2>Reviews</h2>
 
