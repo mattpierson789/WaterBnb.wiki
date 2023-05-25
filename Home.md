@@ -1,4 +1,6 @@
-Welcome to the [WaterBnb](airbnb.com) wiki!  WaterBnb is a Full Stack clone of the Airbnb website.
+Welcome to the [WaterBnb](airbnb.com) wiki!  
+
+WaterBnb is a Full Stack clone of the Airbnb website.
 
 You can find documentation for the project including the Database Schema and Routes as well as a features list and user guide! (pending)
 
