@@ -3,13 +3,13 @@
 
 - `Splash`
 - `Search Bar`
-     - CalendarComponent
-     - NumberGuests
+     - `CalendarComponent`
+     - `NumberGuests`
 
-`/listings/
-    - 'MapComponent'
-    - 'ListingIndex'
-         - Listing
+`/listings`
+- `MapComponent`
+- `ListingIndex`
+     - `Listing`
 
 `/login`
 - `LoginForm`
