@@ -1,4 +1,4 @@
-# Welcome to the WaterBnb wiki!
+# Welcome to the WaterBnb Wiki!
 
 WaterBnb is a Full Stack clone of the Airbnb website.
 
