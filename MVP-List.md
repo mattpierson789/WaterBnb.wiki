@@ -1,6 +1,6 @@
-# Wiki MVPs: Airbnb Clone
+# WaterBnb MVP
 
-This application is designed to replicate the core functionality of Airbnb, a popular online marketplace that connects people who want to rent out their homes with people who are looking for accommodations. The goal of this project is to allow homeowners to list their homes for rent and enable travelers to find and reserve a home stay for their travel needs.
+WaterBnb is designed to replicate the core functionality of Airbnb, a popular online marketplace that connects people who want to rent out their homes with people who are looking for accommodations. The goal of this project is to allow homeowners to list their homes for rent and enable travelers to find and reserve a home stay for their travel needs.
 
 ## 1. Hosting on Render
 
